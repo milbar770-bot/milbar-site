@@ -1,9 +1,9 @@
-/* באנר עוגיות: Google Analytics נטען רק אחרי אישור. כדי להפעיל, מכניסים כאן את מזהה המדידה (G-XXXXXXX) */
+/* באנר עוגיות: Google Analytics נטען רק אחרי אישור. כדי להפעיל, מכניסים כאן את מזהה המדידה (Google tag, GTM-XXXX) */
 (function(){
-var GA_ID='';
+var GA_ID='GTM-TN66RGN7';
 var K='milbar-consent';
 if(!GA_ID)return;
-function load(){if(window.gtag)return;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA_ID,{anonymize_ip:true})}
+function load(){if(window.gtag)return;window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+GA_ID;document.head.appendChild(s)}
 function get(){try{return localStorage.getItem(K)}catch(e){return null}}
 function set(v){try{localStorage.setItem(K,v)}catch(e){}}
 var css=document.createElement('style');

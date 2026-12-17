@@ -15,4 +15,4 @@
 `src/index.js` redirects www.milbar.co.il to milbar.co.il and adds security headers to every response.
 
 ## Google Analytics
-Set the measurement ID (G-XXXXXXX) in `public/assets/consent.js` (`GA_ID`). The cookie banner and GA load only when it is set, and GA loads only after the visitor agrees.
+Set the measurement ID (GTM-XXXXXXX) in `public/assets/consent.js` (`GA_ID`). The cookie banner and GA load only when it is set, and GA loads only after the visitor agrees.
