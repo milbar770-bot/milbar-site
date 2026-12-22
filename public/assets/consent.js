@@ -16,5 +16,5 @@ b.querySelector('.yes').onclick=function(){set('yes');b.remove();load()};
 b.querySelector('.no').onclick=function(){set('no');b.remove()};
 b.querySelector('.yes').focus({preventScroll:true})}
 var c=get();if(c==='yes')load();else if(c!=='no')banner();
-var f=document.querySelector('footer .copy, footer');if(f){var a=document.createElement('a');a.href='#';a.textContent='הגדרות עוגיות';a.style.marginInlineStart='8px';a.onclick=function(e){e.preventDefault();banner()};f.appendChild(document.createTextNode(' · '));f.appendChild(a)}
+var f=document.querySelector('footer .copy')||document.querySelector('footer');if(f){var a=document.createElement('a');a.href='#';a.textContent='הגדרות עוגיות';a.style.marginInlineStart='8px';a.onclick=function(e){e.preventDefault();banner()};f.appendChild(document.createTextNode(' · '));f.appendChild(a)}
 })();

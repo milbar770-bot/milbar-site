@@ -309,3 +309,5 @@ a.float{width:58px;height:58px;padding:0!important;border-radius:50%;display:inl
 a.float svg{width:32px;height:32px}
 .mh .wrap.mh-bar{max-width:1240px;margin-inline:auto;padding-inline:34px}
 @media(max-width:680px){.mh .wrap.mh-bar{padding-inline:16px}}
+
+.site-footer img{height:auto!important}
